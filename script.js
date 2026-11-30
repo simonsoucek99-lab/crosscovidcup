@@ -2,35 +2,43 @@
 // CROSS COVID CUP — DATA, VÝSLEDKY, ACCORDION & NAVIGACE
 // ============================================================
 
+// Souřadnice pro Kolo 1 (Větrná osma) z reálného GPX
+const kolo1TrackPoints = [[50.033913, 14.332908], [50.034161, 14.332818], [50.03449, 14.332675], [50.034697, 14.332557], [50.034813, 14.332476], [50.034923, 14.332369], [50.035246, 14.332037], [50.035395, 14.331901], [50.035505, 14.33174], [50.035528, 14.33174], [50.035528, 14.33174], [50.03554, 14.33174], [50.035465, 14.331515], [50.035402, 14.331335], [50.035355, 14.331121], [50.035298, 14.330887], [50.035246, 14.330528], [50.035188, 14.32997], [50.035147, 14.329727], [50.035119, 14.329549], [50.035009, 14.32892], [50.034952, 14.32856], [50.034934, 14.328354], [50.034923, 14.327949], [50.034888, 14.327706], [50.034888, 14.327706], [50.034744, 14.327796], [50.034582, 14.327868], [50.034097, 14.328029], [50.033959, 14.328057], [50.033792, 14.328057], [50.033745, 14.328057], [50.033716, 14.328048], [50.033694, 14.328021], [50.033682, 14.327976], [50.033619, 14.327815], [50.03348, 14.327463], [50.033399, 14.327257], [50.033353, 14.327113], [50.033318, 14.32696], [50.033289, 14.3268], [50.033232, 14.326421], [50.033186, 14.326117], [50.033174, 14.325937], [50.033169, 14.325767], [50.033174, 14.325694], [50.033174, 14.325694], [50.033041, 14.325631], [50.032937, 14.325587], [50.032834, 14.325587], [50.032713, 14.325614], [50.032637, 14.325658], [50.032493, 14.325748], [50.032412, 14.325775], [50.032332, 14.325794], [50.032268, 14.325748], [50.032222, 14.325712], [50.032188, 14.325622], [50.032141, 14.325497], [50.032095, 14.325362], [50.032009, 14.325012], [50.03198, 14.324876], [50.031974, 14.324689], [50.031951, 14.324427], [50.031951, 14.324104], [50.031951, 14.323897], [50.031957, 14.323826], [50.031957, 14.323503], [50.031962, 14.323323], [50.03198, 14.323215], [50.03202, 14.323125], [50.03206, 14.323062], [50.03217, 14.322928], [50.032188, 14.322874], [50.032199, 14.322838], [50.032199, 14.322838], [50.032205, 14.322819], [50.032222, 14.322739], [50.032199, 14.322272], [50.032193, 14.322047], [50.03221, 14.321913], [50.032228, 14.321823], [50.032251, 14.32176], [50.032349, 14.321544], [50.032383, 14.321436], [50.032436, 14.321266], [50.032534, 14.320861], [50.032649, 14.320467], [50.032701, 14.320314], [50.032764, 14.320169], [50.032845, 14.320089], [50.032926, 14.320018], [50.033036, 14.319955], [50.033105, 14.319928], [50.033105, 14.319928], [50.03322, 14.320107], [50.033278, 14.320224], [50.033694, 14.32379], [50.033705, 14.323916], [50.033694, 14.324014], [50.033676, 14.324113], [50.033659, 14.324194], [50.033572, 14.3244], [50.033376, 14.324841], [50.033244, 14.325165], [50.033203, 14.325344], [50.033203, 14.325344], [50.033174, 14.325497], [50.033174, 14.325595], [50.033174, 14.325694], [50.033169, 14.325767], [50.033174, 14.325937], [50.033186, 14.326117], [50.033232, 14.326421], [50.033215, 14.326593], [50.03318, 14.326754], [50.033116, 14.32688], [50.033047, 14.326997], [50.032996, 14.327069], [50.032961, 14.32714], [50.032932, 14.327203], [50.032914, 14.327293], [50.032914, 14.327375], [50.032926, 14.3275], [50.032949, 14.327626], [50.033024, 14.327913], [50.033156, 14.328614], [50.033186, 14.328784], [50.033238, 14.329117], [50.033238, 14.329117], [50.03326, 14.329243], [50.033313, 14.329503], [50.033342, 14.329602], [50.033434, 14.329826], [50.03348, 14.330079], [50.033561, 14.330608], [50.033711, 14.331497], [50.033832, 14.332287], [50.033901, 14.332889]];
+
 // Mockovaná data kol
 const roundsData = {
     1: {
         id: 1,
-        title: "Kolo 1: Prokopské údolí & Dívčí hrady",
-        subtitle: "1. kolo seriálu • UZAVŘENO",
+        title: "Kolo 1: Větrná osma",
+        subtitle: "1. kolo seriálu • KLUCI 2 KOLA / HOLKY 1 KOLO",
         status: "closed",
         statusText: "UZAVŘENO — VÝSLEDKY ODHALENY",
         date: "Víkend 18.–19. října 2026",
-        distance: "8.4 KM",
-        elevation: "+280 M",
-        terrain: "VÁPENEC / LESNÍ TRAIL",
-        startInfo: "Neděle 10:00 (Hlubočepy, viadukt)",
-        description: "Klasický okruh členitým terénem Prokopského údolí se stoupáním na Dívčí hrady s panoramatickým výhledem na celou Prahu. Prudké skalnaté seběhy a technické pasáže na vápenci prověřily sílu v kotnících i tempo na hranici ANP.",
-        mapyUrl: "https://mapy.cz/s/prokopske-udoli",
-        mapName: "Prokopské údolí & Dívčí hrady (8.4 km okruh)",
+        distance: "2.38 KM (1 OKRUH)",
+        elevation: "+31 M",
+        terrain: "POLNÍ TRAIL / ZPEVNĚNÝ POVRCH",
+        startInfo: "Slivenec (Lochkovská) • 50.0339° N, 14.3329° E",
+        categoryRules: {
+            boys: "KLUCI: 2 KOLA = 4.76 KM (+62 M)",
+            girls: "HOLKY: 1 KOLO = 2.38 KM (+31 M)"
+        },
+        description: "Trasa 'Větrná osma' tvoří klasickou běžeckou osmičku v otevřeném terénu na pomezí Slivence a Lochkova. Čistý polní a zpevněný trail s mírným zvlněním, ideální pro svižné tempo a souboje v křížení osmičky.\n\nPravidla pro toto kolo:\n• KLUCI: 2 kola (celkem 4.76 km, převýšení +62 m)\n• HOLKY: 1 kolo (celkem 2.38 km, převýšení +31 m)\n\nZapisuje se celkový výsledný čas.",
+        mapyUrl: "https://mapy.cz/turisticka?q=50.033913N%2C+14.332908E&x=14.3264&y=50.0337&z=15",
+        mapName: "Větrná osma (Slivenec • 2.38 km okruh)",
         gpxFile: "gpx/kolo-1.gpx",
-        gpxDownloadName: "crosscovidcup_kolo_1.gpx",
+        gpxDownloadName: "crosscovidcup_kolo_1_vetrna_osma.gpx",
         mapImage: "maps/kolo-1.png",
         revealDeadline: "2026-10-19T23:59:59",
+        trackPoints: kolo1TrackPoints,
         defaultResults: [
-            { name: "Martin Černý", time: "36:42" },
-            { name: "Petr Svoboda", time: "38:15" },
-            { name: "Tomáš Dvořák", time: "39:50" },
-            { name: "Jana Novotná", time: "41:20" },
-            { name: "Eva Kučerová", time: "43:05" },
-            { name: "Michal Horák", time: "45:30" },
-            { name: "Jakub Král", time: "48:10" },
-            { name: "David Marek", time: "52:40" }
+            { name: "Martin Černý", time: "18:42" },
+            { name: "Petr Svoboda", time: "19:15" },
+            { name: "Tomáš Dvořák", time: "20:50" },
+            { name: "Jana Novotná", time: "11:20" },
+            { name: "Eva Kučerová", time: "12:05" },
+            { name: "Michal Horák", time: "22:30" },
+            { name: "Jakub Král", time: "24:10" },
+            { name: "David Marek", time: "26:40" }
         ]
     },
     2: {
@@ -294,7 +302,24 @@ function renderRoundDetail(roundId) {
                             <div class="param-value" style="font-size:1rem;">NEDĚLE 10:00</div>
                         </div>
                     </div>
-                    <p class="round-desc-text">${escapeHtml(round.description)}</p>
+
+                    ${round.categoryRules ? `
+                    <div class="category-rules-box">
+                        <div class="cat-rules-title">⚔️ KATEGORIE A POČET KOL PRO TOTO KOLO:</div>
+                        <div class="cat-rules-grid">
+                            <div class="cat-badge-item boys">
+                                <span class="cat-badge-label">🏃 KLUCI (2 KOLA)</span>
+                                <span class="cat-badge-detail">4.76 KM  (+62 M PŘEVÝŠENÍ)</span>
+                            </div>
+                            <div class="cat-badge-item girls">
+                                <span class="cat-badge-label">🏃‍♀️ HOLKY (1 KOLO)</span>
+                                <span class="cat-badge-detail">2.38 KM  (+31 M PŘEVÝŠENÍ)</span>
+                            </div>
+                        </div>
+                    </div>
+                    ` : ''}
+
+                    <p class="round-desc-text" style="white-space: pre-line;">${escapeHtml(round.description)}</p>
                     <p class="round-start-notice">📍 Místo startu: ${escapeHtml(round.startInfo)}</p>
                 </div>
             </section>
@@ -318,12 +343,20 @@ function renderRoundDetail(roundId) {
                         </a>
                     </div>
 
+                    <!-- Interaktivní mapa (Leaflet) s reálnou trasou -->
+                    ${round.trackPoints ? `
+                    <div class="map-interactive-wrapper">
+                        <div class="map-sub-header">🗺️ INTERAKTIVNÍ MAPA TRASY:</div>
+                        <div id="roundInteractiveMap" class="round-leaflet-map"></div>
+                    </div>
+                    ` : ''}
+
                     <!-- Výřez mapy s vyznačenou trasou -->
-                    <div class="map-image-wrapper">
+                    <div class="map-image-wrapper" style="margin-top: 14px;">
                         <img src="${round.mapImage}" alt="Mapa trati ${escapeHtml(round.title)}" class="map-preview-img">
                         <div class="map-caption">
                             <span>📍 ${escapeHtml(round.mapName)}</span>
-                            <span class="map-status-pill">VÝŘEZ Z MAPY.CZ</span>
+                            <span class="map-status-pill">VÝŘEZ Z MAPY</span>
                         </div>
                     </div>
                 </div>
@@ -382,6 +415,60 @@ function renderRoundDetail(roundId) {
             </section>
         </div>
     `;
+
+    // Inicializace interaktivní mapy pro dané kolo
+    if (round.trackPoints && round.trackPoints.length) {
+        setTimeout(() => {
+            initLeafletMap(round);
+        }, 80);
+    }
+}
+
+// Inicializace interaktivní Leaflet mapy
+let currentLeafletMap = null;
+function initLeafletMap(round) {
+    const mapEl = document.getElementById('roundInteractiveMap');
+    if (!mapEl || typeof L === 'undefined' || !round.trackPoints || !round.trackPoints.length) return;
+
+    if (currentLeafletMap) {
+        currentLeafletMap.remove();
+        currentLeafletMap = null;
+    }
+
+    try {
+        const map = L.map('roundInteractiveMap', {
+            scrollWheelZoom: false,
+            zoomControl: true
+        });
+        currentLeafletMap = map;
+
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '© OpenStreetMap contributors',
+            maxZoom: 18
+        }).addTo(map);
+
+        const polyline = L.polyline(round.trackPoints, {
+            color: '#d32020',
+            weight: 5,
+            opacity: 0.95,
+            lineJoin: 'round'
+        }).addTo(map);
+
+        const startPt = round.trackPoints[0];
+        const startIcon = L.divIcon({
+            className: 'leaflet-custom-marker',
+            html: '<div class="start-pin-badge">🚩 START / CÍL</div>',
+            iconSize: [110, 30],
+            iconAnchor: [55, 15]
+        });
+        L.marker(startPt, { icon: startIcon }).addTo(map);
+
+        map.fitBounds(polyline.getBounds(), { padding: [35, 35] });
+
+        setTimeout(() => { map.invalidateSize(); }, 250);
+    } catch (e) {
+        console.error("Leaflet init error:", e);
+    }
 }
 
 // Přepínání simulace stavu před / po nedělní půlnoci

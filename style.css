@@ -84,7 +84,42 @@ body {
     padding: 6px 16px;
     letter-spacing: 0.5px;
     flex-wrap: wrap;
-    gap: 4px;
+    gap: 8px;
+}
+
+.header-meta-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.header-wa-badge {
+    background: #25d366;
+    color: #000000;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 800;
+    padding: 3px 8px;
+    border: 1.5px solid #000000;
+    box-shadow: 2px 2px 0px #000000;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.15s ease;
+}
+
+.header-wa-badge:hover {
+    background: #22c55e;
+    color: #ffffff;
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 3px 0px #000000;
+}
+
+.header-wa-badge .wa-badge-icon {
+    display: flex;
+    align-items: center;
 }
 
 .live-tag {
@@ -328,6 +363,62 @@ body {
 .r-badge.soon {
     background: #fff3c4;
     color: #775c00;
+}
+
+/* WhatsApp komunita v sidebaru */
+.sidebar-group-wa {
+    color: #16a34a !important;
+    border-color: #16a34a !important;
+    margin-top: 6px;
+}
+
+.nav-whatsapp {
+    background: #dcfce7 !important;
+    border-color: #16a34a !important;
+    color: #14532d !important;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-whatsapp:hover {
+    background: #22c55e !important;
+    color: #ffffff !important;
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px #000000;
+}
+
+.wa-icon-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: #16a34a;
+}
+
+.nav-whatsapp:hover .wa-icon-box {
+    color: #ffffff;
+}
+
+.wa-text-col {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    min-width: 0;
+}
+
+.wa-main-text {
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.wa-sub-text {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    font-weight: 700;
+    opacity: 0.85;
 }
 
 .sidebar-summary-card {
@@ -975,6 +1066,12 @@ body {
     font-size: 0.72rem;
     border: 1px solid #fff;
 }
+
+.btn-mapy {
+    background: var(--accent-yellow);
+    color: var(--border-black);
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
     font-weight: 700;
     padding: 8px 14px;
     border: 2px solid var(--border-black);
@@ -988,6 +1085,115 @@ body {
     background: #ffe066;
     transform: translate(-1px, -1px);
     box-shadow: 4px 4px 0px #000;
+}
+
+/* ============================================================
+   KATEGORIE & PRAVIDLA KOL (KLUCI / HOLKY)
+   ============================================================ */
+.category-rules-box {
+    background: #fff8e7;
+    border: 2.5px solid var(--border-black);
+    box-shadow: var(--neo-shadow-sm);
+    padding: 12px 14px;
+    margin-bottom: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.cat-rules-title {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: var(--accent-red);
+    margin-bottom: 10px;
+    display: block;
+    letter-spacing: 0.5px;
+}
+
+.cat-rules-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.cat-badge-item {
+    background: #ffffff;
+    border: 2px solid var(--border-black);
+    padding: 8px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    box-shadow: 2px 2px 0px #000;
+    box-sizing: border-box;
+}
+
+.cat-badge-item.boys {
+    border-left: 6px solid var(--accent-orange);
+}
+
+.cat-badge-item.girls {
+    border-left: 6px solid #e11d48;
+}
+
+.cat-badge-label {
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    letter-spacing: 0.5px;
+    color: var(--border-black);
+}
+
+.cat-badge-detail {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--accent-orange);
+}
+
+.cat-badge-item.girls .cat-badge-detail {
+    color: #e11d48;
+}
+
+/* ============================================================
+   INTERAKTIVNÍ MAPA (LEAFLET)
+   ============================================================ */
+.map-interactive-wrapper {
+    margin-bottom: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.map-sub-header {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: var(--border-black);
+    margin-bottom: 6px;
+    letter-spacing: 0.5px;
+}
+
+.round-leaflet-map {
+    height: 380px;
+    width: 100%;
+    border: 3.5px solid var(--border-black);
+    box-shadow: var(--neo-shadow-sm);
+    z-index: 1;
+    background: #f1f5f9;
+    box-sizing: border-box;
+}
+
+.leaflet-custom-marker .start-pin-badge {
+    background: var(--accent-yellow);
+    color: #000000;
+    border: 2px solid #000000;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 800;
+    padding: 2px 6px;
+    box-shadow: 2px 2px 0px #000000;
+    white-space: nowrap;
+    display: inline-block;
 }
 
 /* ============================================================
@@ -1406,6 +1612,29 @@ body {
         text-align: center;
         padding: 6px 8px;
         font-size: 0.72rem;
+    }
+
+    .header-meta-right {
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .cat-rules-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .round-leaflet-map {
+        height: 280px;
+    }
+
+    .map-actions-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn-gpx, .btn-mapy-link {
+        text-align: center;
+        justify-content: center;
     }
 
     .main-title {
