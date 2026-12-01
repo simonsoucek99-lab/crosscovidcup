@@ -5,15 +5,15 @@
 // Souřadnice pro Kolo 1 (Větrná osma) z reálného GPX
 const kolo1TrackPoints = [[50.033913, 14.332908], [50.034161, 14.332818], [50.03449, 14.332675], [50.034697, 14.332557], [50.034813, 14.332476], [50.034923, 14.332369], [50.035246, 14.332037], [50.035395, 14.331901], [50.035505, 14.33174], [50.035528, 14.33174], [50.035528, 14.33174], [50.03554, 14.33174], [50.035465, 14.331515], [50.035402, 14.331335], [50.035355, 14.331121], [50.035298, 14.330887], [50.035246, 14.330528], [50.035188, 14.32997], [50.035147, 14.329727], [50.035119, 14.329549], [50.035009, 14.32892], [50.034952, 14.32856], [50.034934, 14.328354], [50.034923, 14.327949], [50.034888, 14.327706], [50.034888, 14.327706], [50.034744, 14.327796], [50.034582, 14.327868], [50.034097, 14.328029], [50.033959, 14.328057], [50.033792, 14.328057], [50.033745, 14.328057], [50.033716, 14.328048], [50.033694, 14.328021], [50.033682, 14.327976], [50.033619, 14.327815], [50.03348, 14.327463], [50.033399, 14.327257], [50.033353, 14.327113], [50.033318, 14.32696], [50.033289, 14.3268], [50.033232, 14.326421], [50.033186, 14.326117], [50.033174, 14.325937], [50.033169, 14.325767], [50.033174, 14.325694], [50.033174, 14.325694], [50.033041, 14.325631], [50.032937, 14.325587], [50.032834, 14.325587], [50.032713, 14.325614], [50.032637, 14.325658], [50.032493, 14.325748], [50.032412, 14.325775], [50.032332, 14.325794], [50.032268, 14.325748], [50.032222, 14.325712], [50.032188, 14.325622], [50.032141, 14.325497], [50.032095, 14.325362], [50.032009, 14.325012], [50.03198, 14.324876], [50.031974, 14.324689], [50.031951, 14.324427], [50.031951, 14.324104], [50.031951, 14.323897], [50.031957, 14.323826], [50.031957, 14.323503], [50.031962, 14.323323], [50.03198, 14.323215], [50.03202, 14.323125], [50.03206, 14.323062], [50.03217, 14.322928], [50.032188, 14.322874], [50.032199, 14.322838], [50.032199, 14.322838], [50.032205, 14.322819], [50.032222, 14.322739], [50.032199, 14.322272], [50.032193, 14.322047], [50.03221, 14.321913], [50.032228, 14.321823], [50.032251, 14.32176], [50.032349, 14.321544], [50.032383, 14.321436], [50.032436, 14.321266], [50.032534, 14.320861], [50.032649, 14.320467], [50.032701, 14.320314], [50.032764, 14.320169], [50.032845, 14.320089], [50.032926, 14.320018], [50.033036, 14.319955], [50.033105, 14.319928], [50.033105, 14.319928], [50.03322, 14.320107], [50.033278, 14.320224], [50.033694, 14.32379], [50.033705, 14.323916], [50.033694, 14.324014], [50.033676, 14.324113], [50.033659, 14.324194], [50.033572, 14.3244], [50.033376, 14.324841], [50.033244, 14.325165], [50.033203, 14.325344], [50.033203, 14.325344], [50.033174, 14.325497], [50.033174, 14.325595], [50.033174, 14.325694], [50.033169, 14.325767], [50.033174, 14.325937], [50.033186, 14.326117], [50.033232, 14.326421], [50.033215, 14.326593], [50.03318, 14.326754], [50.033116, 14.32688], [50.033047, 14.326997], [50.032996, 14.327069], [50.032961, 14.32714], [50.032932, 14.327203], [50.032914, 14.327293], [50.032914, 14.327375], [50.032926, 14.3275], [50.032949, 14.327626], [50.033024, 14.327913], [50.033156, 14.328614], [50.033186, 14.328784], [50.033238, 14.329117], [50.033238, 14.329117], [50.03326, 14.329243], [50.033313, 14.329503], [50.033342, 14.329602], [50.033434, 14.329826], [50.03348, 14.330079], [50.033561, 14.330608], [50.033711, 14.331497], [50.033832, 14.332287], [50.033901, 14.332889]];
 
-// Mockovaná data kol
+// Data vypsaných kol (další kola se budou přidávat postupně po zveřejnění)
 const roundsData = {
     1: {
         id: 1,
         title: "Kolo 1: Větrná osma",
         subtitle: "1. kolo seriálu • KLUCI 2 KOLA / HOLKY 1 KOLO",
-        status: "closed",
-        statusText: "UZAVŘENO — VÝSLEDKY ODHALENY",
-        date: "Víkend 18.–19. října 2026",
+        status: "live",
+        statusText: "LIVE — PROBÍHÁ ZÁPIS ČASŮ",
+        date: "Aktuální 1. kolo seriálu",
         distance: "2.38 KM (1 OKRUH)",
         elevation: "+31 M",
         terrain: "POLNÍ TRAIL / ZPEVNĚNÝ POVRCH",
@@ -28,7 +28,7 @@ const roundsData = {
         gpxFile: "gpx/kolo-1.gpx",
         gpxDownloadName: "crosscovidcup_kolo_1_vetrna_osma.gpx",
         mapImage: "maps/kolo-1.png",
-        revealDeadline: "2026-10-19T23:59:59",
+        revealDeadline: "2026-12-06T23:59:59",
         trackPoints: kolo1TrackPoints,
         defaultResults: [
             { name: "Martin Černý", time: "18:42" },
@@ -40,53 +40,6 @@ const roundsData = {
             { name: "Jakub Král", time: "24:10" },
             { name: "David Marek", time: "26:40" }
         ]
-    },
-    2: {
-        id: 2,
-        title: "Kolo 2: Vidoule & Park Cibulka",
-        subtitle: "2. kolo seriálu • AKTUÁLNÍ KOLO",
-        status: "live",
-        statusText: "LIVE — PROBÍHÁ ZÁPIS ČASŮ",
-        date: "Víkend 25.–26. října 2026",
-        distance: "7.2 KM",
-        elevation: "+210 M",
-        terrain: "LESOPARK / SCHODY / PĚŠINY",
-        startInfo: "Neděle 10:00 (Čínský pavilon Cibulka) nebo kdykoliv sólo",
-        description: "Rychlejší, ale zrádný okruh kolem stolové hory Vidoule. Kombinace táhlých výběhů a technických kliček mezi stromy v přírodním parku Košíře-Motol a lesoparku Cibulka. Ideální pro tempový běh.",
-        mapyUrl: "https://mapy.cz/s/vidoule-cibulka",
-        mapName: "Vidoule & Cibulka okruh (7.2 km)",
-        gpxFile: "gpx/kolo-2.gpx",
-        gpxDownloadName: "crosscovidcup_kolo_2.gpx",
-        mapImage: "maps/kolo-2.png",
-        revealDeadline: "2026-10-26T23:59:59",
-        defaultResults: [
-            { name: "Petr Svoboda", time: "32:10" },
-            { name: "Jana Novotná", time: "34:45" },
-            { name: "Martin Černý", time: "35:12" },
-            { name: "Filip Beneš", time: "37:50" },
-            { name: "Lucie Pokorná", time: "39:20" },
-            { name: "Michal Horák", time: "41:05" }
-        ]
-    },
-    3: {
-        id: 3,
-        title: "Kolo 3: Radotínské údolí & Lochkov",
-        subtitle: "3. kolo seriálu • PŘÍPRAVA",
-        status: "upcoming",
-        statusText: "PŘIPRAVUJE SE",
-        date: "Víkend 1.–2. listopadu 2026",
-        distance: "9.6 KM",
-        elevation: "+320 M",
-        terrain: "KAMENITÁ ROKLE / PŘECHOD HŘEBENE",
-        startInfo: "Neděle 10:00 (Radotín, lávka u řeky)",
-        description: "Královská etapa seriálu v divokém Radotínském údolí podél potoka s technickým traverzovým seběhem zpět. Maximální prověrka vytrvalosti a práce v kopcích.",
-        mapyUrl: "https://mapy.cz/s/radotinske-udoli",
-        mapName: "Radotínská rokle (9.6 km)",
-        gpxFile: "gpx/kolo-3.gpx",
-        gpxDownloadName: "crosscovidcup_kolo_3.gpx",
-        mapImage: "maps/kolo-3.png",
-        revealDeadline: "2026-11-02T23:59:59",
-        defaultResults: []
     }
 };
 
@@ -139,7 +92,7 @@ function isRoundRevealed(round) {
 // ============================================================
 // PŘEPÍNÁNÍ POHLEDŮ (ROUTER)
 // ============================================================
-let currentRoundId = 2;
+let currentRoundId = 1;
 
 function navigateTo(target, roundId) {
     // Zavření mobilního sidebaru, pokud je otevřen
@@ -545,38 +498,31 @@ function renderOverallStandings() {
     const tbody = document.getElementById('overallStandingsBody');
     if (!tbody) return;
 
-    // Kolo 1
-    const r1 = getRoundResults(1).sort((a, b) => timeToSeconds(a.time) - timeToSeconds(b.time));
-    const r1Total = r1.length;
-    const r1Scores = {};
-    r1.forEach((r, idx) => {
-        r1Scores[r.name] = 1 + (r1Total - (idx + 1));
-    });
+    const roundIds = Object.keys(roundsData).map(id => parseInt(id, 10)).sort((a, b) => a - b);
+    const roundScores = {};
+    const allNames = new Set();
 
-    // Kolo 2
-    const r2 = getRoundResults(2).sort((a, b) => timeToSeconds(a.time) - timeToSeconds(b.time));
-    const r2Total = r2.length;
-    const r2Scores = {};
-    r2.forEach((r, idx) => {
-        r2Scores[r.name] = 1 + (r2Total - (idx + 1));
+    roundIds.forEach(rId => {
+        const sorted = getRoundResults(rId).sort((a, b) => timeToSeconds(a.time) - timeToSeconds(b.time));
+        const totalInRound = sorted.length;
+        roundScores[rId] = {};
+        sorted.forEach((r, idx) => {
+            roundScores[rId][r.name] = 1 + (totalInRound - (idx + 1));
+            allNames.add(r.name);
+        });
     });
 
     // Agregace
-    const runnersMap = {};
-    const allNames = new Set([...Object.keys(r1Scores), ...Object.keys(r2Scores)]);
-
-    allNames.forEach(name => {
-        const p1 = r1Scores[name] || 0;
-        const p2 = r2Scores[name] || 0;
-        runnersMap[name] = {
-            name,
-            kolo1: p1,
-            kolo2: p2,
-            total: p1 + p2
-        };
-    });
-
-    const standingsArray = Object.values(runnersMap).sort((a, b) => b.total - a.total);
+    const standingsArray = Array.from(allNames).map(name => {
+        let total = 0;
+        const perRound = {};
+        roundIds.forEach(rId => {
+            const pts = roundScores[rId][name] || 0;
+            perRound[rId] = pts;
+            total += pts;
+        });
+        return { name, perRound, total };
+    }).sort((a, b) => b.total - a.total);
 
     tbody.innerHTML = standingsArray.map((runner, index) => {
         const rank = index + 1;
@@ -585,12 +531,16 @@ function renderOverallStandings() {
         else if (rank === 2) badgeClass = "rank-2";
         else if (rank === 3) badgeClass = "rank-3";
 
+        const roundCells = roundIds.map(rId => {
+            const pts = runner.perRound[rId] || 0;
+            return `<td class="th-num">${pts > 0 ? pts + ' b' : '—'}</td>`;
+        }).join("");
+
         return `
             <tr>
                 <td class="th-rank"><span class="rank-badge ${badgeClass}">${rank}.</span></td>
                 <td><strong>${escapeHtml(runner.name)}</strong></td>
-                <td class="th-num">${runner.kolo1 > 0 ? runner.kolo1 + ' b' : '—'}</td>
-                <td class="th-num">${runner.kolo2 > 0 ? runner.kolo2 + ' b' : '—'}</td>
+                ${roundCells}
                 <td class="td-total-points">${runner.total} b</td>
             </tr>
         `;
