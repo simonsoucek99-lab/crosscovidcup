@@ -343,15 +343,13 @@ function renderRoundDetail(roundId) {
                         </a>
                     </div>
 
-                    <!-- Interaktivní mapa (Leaflet) s reálnou trasou -->
+                    <!-- Interaktivní mapa (Leaflet) s reálnou trasou, případně statický výřez -->
                     ${round.trackPoints ? `
                     <div class="map-interactive-wrapper">
                         <div class="map-sub-header">🗺️ INTERAKTIVNÍ MAPA TRASY:</div>
                         <div id="roundInteractiveMap" class="round-leaflet-map"></div>
                     </div>
-                    ` : ''}
-
-                    <!-- Výřez mapy s vyznačenou trasou -->
+                    ` : `
                     <div class="map-image-wrapper" style="margin-top: 14px;">
                         <img src="${round.mapImage}" alt="Mapa trati ${escapeHtml(round.title)}" class="map-preview-img">
                         <div class="map-caption">
@@ -359,6 +357,7 @@ function renderRoundDetail(roundId) {
                             <span class="map-status-pill">VÝŘEZ Z MAPY</span>
                         </div>
                     </div>
+                    `}
                 </div>
             </section>
 
